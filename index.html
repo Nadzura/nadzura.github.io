@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Архив: Инцидент // Потерянный Лор</title>
+    <style>
+        body {
+            background-color: #050505;
+            color: #d3d3d3;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 40px;
+            overflow-x: hidden;
+        }
+
+        /* Эффект старого CRT-монитора */
+        body::after {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            background: rgba(18, 16, 16, 0.1);
+            opacity: 0;
+            z-index: 2;
+            pointer-events: none;
+            animation: flicker 0.15s infinite;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            border-left: 2px solid #8b0000;
+            padding-left: 20px;
+        }
+
+        h1 {
+            color: #8b0000;
+            font-size: 2.5em;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+        }
+
+        .date {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 1.1em;
+            margin-bottom: 20px;
+            text-shadow: 0 0 2px rgba(211, 211, 211, 0.3);
+        }
+
+        .glitch-text {
+            color: #ff0000;
+            font-weight: bold;
+        }
+
+        /* Анимация мерцания экрана */
+        @keyframes flicker {
+            0% { opacity: 0.02; }
+            50% { opacity: 0.05; }
+            100% { opacity: 0.02; }
+        }
+
+        /* Сканирующая полоса */
+        .scanline {
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(0deg, rgba(0,0,0,0) 0%, rgba(139,0,0,0.1) 50%, rgba(0,0,0,0) 100%);
+            opacity: 0.1;
+            position: fixed;
+            bottom: 100%;
+            left: 0;
+            animation: scanline 8s linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes scanline {
+            0% { bottom: 100%; }
+            100% { bottom: -100px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="scanline"></div>
+    
+    <div class="container">
+        <h1>Протокол Разложения</h1>
+        <div class="date">Запись: Системная ошибка /// Дата неизвестна</div>
+
+        <p>Мы строили иллюзии, надеясь, что бетонные стены нас спасут. Но гниение началось не снаружи. Общество прогнило изнутри, медленно, как забытый в подвале плод.</p>
+
+        <p>Я смотрю на пустые улицы. Время здесь больше не имеет значения. Оно застыло, превратившись в вязкую, холодную массу. Каждый шаг эхом отдается в пустоте. <span class="glitch-text">Они всё еще думают, что живы.</span></p>
+
+        <p>Это не конец света в привычном понимании. Никаких взрывов. Никакого огня. Только тишина и осознание того, что мы сами выкопали эту яму. И теперь мы на дне.</p>
+        
+        <p>Следующий лог заблокирован. Для доступа требуется уровень допуска "Мертвец".</p>
+    </div>
+</body>
+</html>
